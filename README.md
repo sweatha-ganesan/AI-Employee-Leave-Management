@@ -46,35 +46,27 @@ This project presents a functional proof of concept to improve access to leave i
 
 ## 5. Project Structure
 
-```text
-AI_Employee_Leave_Management/
+```AI-Employee-Leave-Management/
 │
-├── src/
-│   ├── streamlit_app.py
-│   ├── app.py
-│   ├── access_control.py
-│   ├── auth.py
-│   ├── leave_calculator.py
-│   ├── generate_data.py
-│   └── validate_data.py
+├── access_control.py
+├── app.py
+├── auth.py
+├── generate_data.py
+├── leave_calculator.py
+├── streamlit_app.py
+├── validate_data.py
 │
-├── tests/
-│   ├── test_access_control.py
-│   ├── test_auth.py
-│   └── test_leave_calculator.py
+├── test_access_control.py
+├── test_auth.py
+├── test_leave_calculator.py
 │
-├── data/
-│   ├── employees.csv
-│   └── leave_records.csv
-│
-├── policy/
-│   └── leave_policy.txt
-│
-├── documentation/
-│   └── BA_Case_Study.pdf
-│
+├── employees.csv
+├── leave_records.csv
+├── leave_policy.txt
+├── BA_Case_Study.pdf
+├── requirements.txt
 ├── .gitignore
-└── requirements.txt
+└── README.md
 ```
 
 ## 6. Business Rules
