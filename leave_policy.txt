@@ -1,0 +1,44 @@
+
+ABC TECHNOLOGIES
+EMPLOYEE LEAVE POLICY
+
+POLICY PERIOD
+- This policy applies to the calendar year 2026.
+- Employees who joined before 1 January 2026 are eligible for the full annual entitlement.
+- Leave entitlements are not prorated in this prototype.
+
+1. CASUAL LEAVE (CL)
+- Employees are entitled to 12 days of Casual Leave per year.
+- Casual Leave is paid.
+- Manager approval is required before taking Casual Leave.
+
+2. SICK LEAVE (SL)
+- Employees are entitled to 10 days of Sick Leave per year.
+- Sick Leave is paid.
+- Manager approval is required before taking Sick Leave.
+- A medical certificate is required when Sick Leave exceeds 2 consecutive working days.
+
+3. WORKING-DAY RULES
+- The working week is Monday to Friday.
+- Saturdays and Sundays are excluded from leave-day calculations.
+- Public holidays are not separately considered in this prototype.
+- A public holiday falling on a weekday is counted as a working day.
+- Only whole-day leave is supported. Half-day leave is not included.
+
+4. LEAVE BALANCE RULES
+- Leave entitlements are calculated on an annual basis.
+- Unused leave cannot be carried forward.
+- Only approved leave is deducted from the entitlement.
+- Pending and rejected leave requests are not deducted.
+- Approved future leave is reserved against the available balance.
+
+5. GENERAL GUIDELINES
+- Employees must obtain reporting manager approval before taking leave.
+- Leave approval is the responsibility of the reporting manager.
+- Employees should contact HR for questions or exceptional circumstances not covered by this policy.
+
+6. POLICY LIMITATIONS
+- This prototype covers only Casual Leave and Sick Leave.
+- Maternity leave, paternity leave, earned leave and leave encashment are outside the scope of this policy.
+- The prototype does not maintain a separate public-holiday calendar.
+- The assistant provides information only; it does not submit leave requests or approve/reject leave.
